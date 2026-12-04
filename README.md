@@ -203,4 +203,4 @@ A IA generativa foi usada como copiloto: o grupo decidiu a arquitetura, validou 
 | ------------------------------ | --------------------- | ---------------------------------------------------------------------- |
 | Flávio Felipe                  | @flaviocost           | Estrutura do projeto, deploy, PWA, organização do grupo [PREENCHER: CI, testes e refatoração, se 0] |
 | Dwiestt lima | [PREENCHER: @usuario] | [PREENCHER: o que entregou]                                            |
-| João Lucas   | [PREENCHER: @usuario] | [PREENCHER: o que entregou]                                            |
+| João Lucas   | [PREENCHER: @lucassanntos] | [PREENCHER: back-end, adicionar item e total, editar e remover]                                            |
