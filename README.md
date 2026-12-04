@@ -104,7 +104,6 @@ npm run preview
 | npm run preview | Serve localmente a build de produção            |
 | npm run lint    | Executa o ESLint em todo o projeto              |
 
-[PREENCHER: acrescente aqui o script de testes, se existir]
 
 ## Arquitetura e responsabilidades
 
@@ -116,12 +115,12 @@ O código segue o Princípio da Responsabilidade Única (SRP): cada arquivo tem 
 | src/App.tsx                   | [PREENCHER: o que sobrou no App depois da refatoração]              |
 | src/item.ts                   | Tipos ItemCompra e ListaCompras                                 |
 | src/armazenamento.ts          | Ler, validar e gravar as listas no localStorage                   |
-| [PREENCHER: pasta de componentes] | Partes da interface (telas, formulário, cartões)                  |
-| [PREENCHER: arquivo do hook]    | Estado das listas e operações (criar e excluir lista, adicionar, editar e remover produto) |
-| [PREENCHER: arquivo dos formatadores] | Formatação de dinheiro e cálculo do total                     |
+| src/componentes               |  Partes da interface (telas, formulário, cartões)                 |
+| src/hook                      | Estado das listas e operações (criar e excluir lista, adicionar, editar e remover produto) |
+| src/formatadores             | Formatação de dinheiro e cálculo do total                     |
 | vite.config.ts                | Configuração do Vite e do PWA (manifest e service worker)           |
 
-*Exemplo de refatoração:* as três listas recomendadas (festa, casa de férias e farmácia) tinham o mesmo código repetido três vezes. Elas passaram a ser uma lista de dados percorrida por um único trecho de código. [PREENCHER: confirme se foi isso que o grupo fez]
+*Exemplo de refatoração:* as três listas recomendadas (festa, casa de férias e farmácia) tinham o mesmo código repetido três vezes. Elas passaram a ser uma lista de dados percorrida por um único trecho de código.
 
 ## Modelo de dados
 
@@ -164,9 +163,6 @@ Depois de instalado, o app abre em tela cheia, sem a barra do navegador.
 - *Segurança de dependências:* o npm audit apontou vulnerabilidades moderadas no pacote minimatch, e a versão foi forçada para 11.0.5, fora da faixa vulnerável, pelo campo overrides do package.json.
 - *Sem login e sem banco na v1:* decisão de escopo, explicada acima.
 
-## Testes e integração contínua
-
-[PREENCHER: descreva os testes automatizados (o que cobrem) e o fluxo de GitHub Actions em .github/workflows (o que roda a cada push e Pull Request). Se algum deles não existir, apague esta seção em vez de prometer.]
 
 ## Como o grupo trabalhou
 
@@ -200,5 +196,5 @@ A IA generativa foi usada como copiloto: o grupo decidiu a arquitetura, validou 
 | Membro                         | GitHub                | Responsabilidades                                                      |
 | ------------------------------ | --------------------- | ---------------------------------------------------------------------- |
 | Flávio Felipe                  | @flaviocost           | Estrutura do projeto, deploy, PWA, organização do grupo [PREENCHER: CI, testes e refatoração, se 0] |
-| Dwiestt lima | [PREENCHER: @usuario] | [PREENCHER: o que entregou]                                            |
-| João Lucas   | [PREENCHER: @lucassanntos] | [PREENCHER: back-end, adicionar item e total, editar e remover]                                            |
+| Dwiestt lima | @dwiestt | redme, armazenar dados.                                           |
+| João Lucas   | @lucassanntos | back-end, adicionar item e total, editar e remover]                                            |
