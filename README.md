@@ -2,9 +2,7 @@
 
 Aplicativo web para organizar compras por mercado, controlar quantidades e preços e ver o valor total da compra atualizado em tempo real. Os dados ficam salvos no próprio aparelho, e o app pode ser instalado no celular (PWA).
 
-*Aplicação no ar:* [PREENCHER: link da Vercel]
-
-[PREENCHER: print ou GIF da aplicação]
+*Aplicação no ar: https://lista-de-compras-seven-phi.vercel.app/
 
 ## Sumário
 
